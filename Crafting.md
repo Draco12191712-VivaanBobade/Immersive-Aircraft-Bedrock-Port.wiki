@@ -1,6 +1,8 @@
 # Crafting
 
-Everything is made on a crafting table. You can also find all of it in the recipe book!
+Everything is made on a crafting table. You can also find all of it in the recipe book! The aircraft & weapons are in the **Equipment** tab, & the parts & upgrades are in the **Items** tab. They're named after the aircraft, so search for "Biplane" (not "aircraft") lol.
+
+You'll need the parts first! Most aircraft are made from Hulls, Engines, Propellers & Sails, so craft those before the aircraft itself.
 
 ## Aircraft
 | Aircraft | Ingredients |
@@ -55,7 +57,7 @@ The Aircraft Settings item has no recipe. You get one when you first join a worl
 | Precision Sights | 1 Spyglass, 2 Glass Panes |
 | Rapid Reload | 1 Industrial Gears, 2 Redstone |
 | Bomb Bay Module | 1 Bomb Bay, 2 Iron Ingots |
-| External Cargo Hooks | 2 Chains, 1 Lead, 1 Tripwire Hook |
+| External Cargo Hooks | 2 Iron Chains, 1 Lead, 1 Tripwire Hook |
 | Gunner Control Stations | 2 Rotary Cannons, 1 Hull, 2 Iron Ingots |
 | Passenger Parachute System | 3 White Wool, 1 String |
 | Searchlight | 1 Redstone Lamp, 2 Glass |
