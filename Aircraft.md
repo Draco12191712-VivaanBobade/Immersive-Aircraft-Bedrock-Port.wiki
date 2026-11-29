@@ -12,12 +12,12 @@ There are seven aircraft, & each one has its own **unique** features!
 | Cargo Airship | 2 | 1 boiler | 80 | 0 | 4 | Banner, dye | ~8.5 blocks/s |
 | Quadrocopter | 1 | 1 boiler | 6 | 1 | 1 | Super precise | ~7.5 blocks/s |
 
-Top speeds are with the default world settings.
+Top speeds are with the default world settings. Every aircraft except the Cargo Airship can take the [[Autopilot]] module (it needs a weapon slot), & only the planes can do [[Aerobatics]].
 
 ## Biplane
 *"Fast and rather reliable. Make sure your runway is long enough."*
 
-The classic! One seat, one boiler, & the fastest thing in the sky. It has 16 cargo slots, 1 weapon slot, 4 upgrade slots, a banner slot, & a booster slot for firework rockets. It needs a runway, but hold the stick forward & it lifts off by itself after about 2 seconds.
+The classic! One seat, one boiler, & the fastest thing in the sky. It has 16 cargo slots, 1 weapon slot, 4 upgrade slots, a banner slot, & a booster slot for firework rockets. It needs a runway, but hold the stick forward & it lifts off by itself after about 2 seconds. Put a banner on it & it shows up on top of the upper wing & under the lower wing, just like in Java!
 
 ## Bamboo Hopper
 *"A chonky aircraft with three seats and pontoons to land safely on water."*
@@ -32,12 +32,12 @@ This beast is the only thing you need for war. And that too, the best thing! It 
 ## Gyrodyne
 *"Muscle-powered copter. Give it a good push and off it flies!"*
 
-This has 2 seats & is powered by, well, nothing! Well, it's actually powered by you: spinning the rotor uses your food. Hold forward to spin the rotor up, then look up to lift off. It has 18 cargo slots, 1 weapon slot & 3 upgrade slots. And since there's no boiler, it doesn't explode when it crashes!
+This has 2 seats & is powered by, well, nothing! Okay, it's actually powered by you: spinning the rotor uses your food. Hold forward to spin the rotor up, then it lifts off. It has 18 cargo slots, 1 weapon slot & 3 upgrade slots. And since there's no boiler, it doesn't explode in a normal crash!
 
 ## Airship
 *"Slow but easy to maneuver."*
 
-The Airship has 2 seats, runs on a boiler, & is the easiest thing to fly. It has 16 cargo slots, 1 weapon slot & 3 upgrade slots. It's slow & steady, can go straight up & down, & has a banner slot plus a dye slot to color the balloon!
+The Airship has 2 seats, runs on a boiler, & is the easiest thing to fly. It has 16 cargo slots, 1 weapon slot & 3 upgrade slots. It's slow & steady, can go straight up & down, & has a banner slot (the banner shows on the balloon) plus a dye slot for the sails!
 
 ## Cargo Airship
 *"Slow and fuel hungry but carries an entire storage."*
